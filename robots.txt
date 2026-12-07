@@ -1,0 +1,7 @@
+# robots.txt for YEA LEATHER MANUFACTURING
+# Production domain configuration (yealeather.com.et)
+
+User-agent: *
+Allow: /
+
+Sitemap: https://yealeather.com.et/sitemap.xml

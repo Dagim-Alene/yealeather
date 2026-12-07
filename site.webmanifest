@@ -1,0 +1,22 @@
+{
+  "name": "YEA LEATHER MANUFACTURING",
+  "short_name": "YEA Leather",
+  "description": "Ethiopian Genuine Leather Atelier in Addis Ababa. Crafting Elegance. Creating Lasting Value.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#1E1410",
+  "theme_color": "#1E1410",
+  "icons": [
+    {
+      "src": "/assets/favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "/assets/apple-touch-icon.png",
+      "sizes": "180x180",
+      "type": "image/png"
+    }
+  ]
+}
