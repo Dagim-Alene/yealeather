@@ -1,0 +1,81 @@
+/* ==========================================================================
+   YEA LEATHER MANUFACTURING - DESIGN TOKENS
+   Aesthetic: Quiet Luxury Editorial Fashion House
+   ========================================================================== */
+
+:root {
+  /* --- Brand Color Palette --- */
+  --color-espresso: #1E1410;       /* Main dark background & primary typography on light */
+  --color-espresso-deep: #140D0A;  /* Deepest shadow tone */
+  --color-cocoa: #2B1D16;          /* Dark cocoa - secondary dark container & marquee */
+  --color-cocoa-light: #3D2B22;    /* Elevated surface tone */
+  --color-cognac: #8B5A2B;         /* Cognac leather accent */
+  --color-cognac-muted: rgba(139, 90, 43, 0.25);
+  --color-antique-gold: #B89B5E;   /* Signature antique gold */
+  --color-gold-hover: #D4BC82;     /* Lighter gold for interactive states */
+  --color-gold-hairline: rgba(184, 155, 94, 0.22); /* 1px hairline dividers */
+  --color-gold-subtle: rgba(184, 155, 94, 0.08);   /* Subtle gold tint */
+  --color-ivory: #F6F0E6;          /* Main light - typography on dark, background for light */
+  --color-ivory-muted: rgba(246, 240, 230, 0.72); /* Secondary body text on dark */
+  --color-warm-sand: #E8DCC8;      /* Warm sand - tertiary light */
+  --color-oxblood: #5A1A1A;        /* Rare accent only */
+
+  /* --- Typography --- */
+  --font-serif: 'Cormorant Garamond', Garamond, Georgia, serif;
+  --font-sans: 'Jost', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+
+  /* Font Weights */
+  --fw-light: 300;
+  --fw-regular: 400;
+  --fw-medium: 500;
+  --fw-semibold: 600;
+
+  /* Fluid Type Scale (clamp) */
+  --text-xs: clamp(0.7rem, 0.65rem + 0.25vw, 0.8rem);
+  --text-sm: clamp(0.82rem, 0.78rem + 0.2vw, 0.92rem);
+  --text-base: clamp(1rem, 0.95rem + 0.25vw, 1.125rem); /* 16px - 18px */
+  --text-md: clamp(1.15rem, 1.05rem + 0.4vw, 1.35rem);
+  --text-lg: clamp(1.4rem, 1.2rem + 0.9vw, 1.85rem);
+  --text-xl: clamp(1.85rem, 1.5rem + 1.5vw, 2.5rem);
+  --text-2xl: clamp(2.4rem, 1.9rem + 2.2vw, 3.6rem);
+  --text-hero: clamp(2.75rem, 2rem + 4.5vw, 6.25rem); /* Huge serif headline */
+
+  /* Letter Spacing */
+  --ls-tight: -0.02em;
+  --ls-normal: 0em;
+  --ls-wide: 0.08em;
+  --ls-caps: 0.22em;     /* Small caps labels */
+  --ls-caps-wide: 0.35em; /* Extreme luxury letter-spacing */
+
+  /* Line Heights */
+  --lh-tight: 1.08;
+  --lh-heading: 1.2;
+  --lh-body: 1.75;
+
+  /* --- Spacing System --- */
+  --space-2xs: 0.25rem;
+  --space-xs: 0.5rem;
+  --space-sm: 1rem;
+  --space-md: 1.75rem;
+  --space-lg: 2.75rem;
+  --space-xl: 4.5rem;
+  --space-2xl: 6.5rem;
+  --space-section: clamp(7.5rem, 6rem + 6vw, 12.5rem); /* min 120px desktop padding */
+
+  /* --- Layout & Container --- */
+  --max-width: 1440px;
+  --gutter: clamp(1.25rem, 0.75rem + 2.5vw, 4rem);
+
+  /* --- Transitions & Animations --- */
+  --ease-luxury: cubic-bezier(0.215, 0.61, 0.355, 1); /* Confident power3.out ease */
+  --ease-in-out-luxury: cubic-bezier(0.77, 0, 0.175, 1);
+  --duration-fast: 0.35s;
+  --duration-mid: 0.75s;
+  --duration-slow: 1.2s;
+  --duration-luxe: 1.6s;
+
+  /* --- Depth & Elevation --- */
+  --border-hairline: 1px solid var(--color-gold-hairline);
+  --border-gold: 1px solid var(--color-antique-gold);
+  --noise-opacity: 0.038; /* 3.8% subtle grain */
+}

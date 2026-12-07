@@ -1,0 +1,198 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>404 — Page Not Found | Yea Leather Manufacturing</title>
+  <meta name="description" content="The requested piece or page was not found in our atelier archives. Return to YEA Leather Manufacturing home.">
+  <meta name="theme-color" content="#1E1410">
+  <meta name="robots" content="noindex, follow">
+
+  <link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
+  <link rel="apple-touch-icon" sizes="180x180" href="assets/apple-touch-icon.png">
+
+  <!-- Google Fonts: Cormorant Garamond & Jost -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;1,300;1,400&family=Jost:wght@300;400;500&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="css/tokens.css">
+  <link rel="stylesheet" href="css/base.css">
+  <link rel="stylesheet" href="css/components.css">
+
+  <style>
+    .page-404 {
+      min-height: 100vh;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      background-color: var(--color-espresso);
+      color: var(--color-ivory);
+      position: relative;
+      padding: clamp(1.5rem, 3vw, 3rem);
+    }
+    .page-404__header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding-bottom: 2rem;
+      border-bottom: 1px solid var(--color-gold-hairline);
+    }
+    .page-404__brand {
+      display: flex;
+      flex-direction: column;
+      text-decoration: none;
+      line-height: 1;
+    }
+    .page-404__brand-logo {
+      font-family: var(--font-serif);
+      font-size: 2rem;
+      font-weight: var(--fw-light);
+      letter-spacing: 0.18em;
+      color: var(--color-ivory);
+    }
+    .page-404__brand-sub {
+      font-family: var(--font-sans);
+      font-size: 0.65rem;
+      letter-spacing: var(--ls-caps-wide);
+      text-transform: uppercase;
+      color: var(--color-antique-gold);
+      margin-top: 0.25rem;
+    }
+    .page-404__content {
+      max-width: 680px;
+      margin: 4rem auto;
+      text-align: center;
+    }
+    .page-404__num {
+      font-family: var(--font-serif);
+      font-size: clamp(5rem, 12vw, 9rem);
+      font-weight: var(--fw-light);
+      color: var(--color-antique-gold);
+      line-height: 1;
+      opacity: 0.85;
+      letter-spacing: 0.05em;
+    }
+    .page-404__eyebrow {
+      font-family: var(--font-sans);
+      font-size: var(--text-xs);
+      letter-spacing: var(--ls-caps);
+      text-transform: uppercase;
+      color: var(--color-antique-gold);
+      margin-bottom: 1rem;
+    }
+    .page-404__title {
+      font-family: var(--font-serif);
+      font-size: var(--text-2xl);
+      font-weight: var(--fw-light);
+      line-height: var(--lh-heading);
+      margin-bottom: 1.25rem;
+      color: var(--color-ivory);
+    }
+    .page-404__desc {
+      font-size: var(--text-base);
+      color: var(--color-ivory-muted);
+      line-height: var(--lh-body);
+      margin-bottom: 2.5rem;
+    }
+    .page-404__actions {
+      display: flex;
+      gap: 1.25rem;
+      justify-content: center;
+      flex-wrap: wrap;
+    }
+    .page-404__footer {
+      border-top: 1px solid var(--color-gold-hairline);
+      padding-top: 1.5rem;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      font-size: 0.75rem;
+      letter-spacing: 0.08em;
+      color: rgba(246, 240, 230, 0.45);
+      flex-wrap: wrap;
+      gap: 1rem;
+    }
+  </style>
+</head>
+<body class="page-404">
+  <div class="grain-overlay" aria-hidden="true"></div>
+
+  <div class="page-transition" id="pageTransition" aria-hidden="true">
+    <div class="page-transition__ambient" aria-hidden="true"></div>
+    <div class="page-transition__content">
+      <div class="page-transition__wordmark-wrap">
+        <span class="page-transition__wordmark">YEA</span>
+        <span class="page-transition__sweep" aria-hidden="true"></span>
+      </div>
+      <span class="page-transition__rule" aria-hidden="true"></span>
+      <span class="page-transition__label">Leather Manufacturing</span>
+    </div>
+  </div>
+
+  <header class="page-404__header">
+    <a href="index.html" class="page-404__brand" aria-label="YEA Leather Manufacturing Home">
+      <span class="page-404__brand-logo">YEA</span>
+      <span class="page-404__brand-sub">Leather Manufacturing</span>
+    </a>
+    <span style="font-size: 0.75rem; letter-spacing: 0.15em; color: var(--color-antique-gold); text-transform: uppercase;">
+      Addis Ababa Atelier
+    </span>
+  </header>
+
+  <main class="page-404__content">
+    <div class="page-404__num" aria-hidden="true">404</div>
+    <div class="page-404__eyebrow">ARCHIVE NOTICE</div>
+    <h1 class="page-404__title">The piece you seek has not been found.</h1>
+    <p class="page-404__desc">
+      This room or reference does not exist or has been relocated to our private workshop archives. We invite you to return to our curated collections or consult with our artisans directly.
+    </p>
+    <div class="page-404__actions">
+      <a href="index.html" class="btn btn--gold-fill">
+        <span>Return to Atelier Home</span>
+      </a>
+      <a href="index.html#custom" class="btn btn--outline-gold">
+        <span>Request a Bespoke Piece</span>
+      </a>
+    </div>
+  </main>
+
+  <footer class="page-404__footer">
+    <span>&copy; YEA LEATHER MANUFACTURING &bull; ADDIS ABABA, ETHIOPIA</span>
+    <span style="color: var(--color-antique-gold);">CRAFTING ELEGANCE. CREATING LASTING VALUE.</span>
+  </footer>
+
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js" defer></script>
+  <script>
+    document.addEventListener('DOMContentLoaded', function() {
+      var overlay = document.getElementById('pageTransition');
+      var content = overlay ? overlay.querySelector('.page-transition__content') : null;
+      var rule    = overlay ? overlay.querySelector('.page-transition__rule') : null;
+      var mainEl  = document.querySelector('.page-404__content');
+      var prefersRM = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+      document.addEventListener('click', function(e) {
+        var link = e.target.closest('a[href]');
+        if (!link) return;
+        var href = link.getAttribute('href');
+        if (!href || href.startsWith('#') || href.startsWith('mailto:') ||
+            href.startsWith('tel:') || href.startsWith('http') || link.target === '_blank') return;
+        if (prefersRM || !overlay || typeof gsap === 'undefined') return;
+
+        e.preventDefault();
+        sessionStorage.setItem('yea_transition_active', '1');
+        overlay.classList.add('is-active');
+        var tl = gsap.timeline({ onComplete: function() { window.location.href = href; } });
+        if (mainEl) {
+          tl.to(mainEl, { scale: 0.97, filter: 'blur(5px)', opacity: 0.15, duration: 0.38, ease: 'power2.inOut' }, 0);
+        }
+        tl.fromTo(overlay, { opacity: 0 }, { opacity: 1, duration: 0.38, ease: 'power2.inOut' }, 0)
+          .fromTo(content, { opacity: 0, y: 12 }, { opacity: 1, y: 0, duration: 0.32, ease: 'power3.out' }, '-=0.12');
+        if (rule) {
+          tl.fromTo(rule, { scaleX: 0 }, { scaleX: 1, duration: 0.36, ease: 'power3.inOut' }, '-=0.2');
+        }
+      });
+    });
+  </script>
+</body>
+</html>
