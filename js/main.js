@@ -17,7 +17,7 @@ const CONTACT = {
   HOURS:           "",                      // TODO: e.g. "Mon–Sat, 9 AM – 6 PM EAT"
   MAP_EMBED_URL:   "",                      // TODO: Google Maps iframe embed URL
   SOCIALS: {
-    instagram: "https://www.instagram.com/make_leather",
+    instagram: "https://www.instagram.com/yea_leather/",
     facebook:  "",
     tiktok:    "https://www.tiktok.com/@make.leather",
     telegram:  "",
