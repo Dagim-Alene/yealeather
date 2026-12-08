@@ -1,37 +1,165 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <!--
   sitemap.xml for YEA LEATHER MANUFACTURING (https://yealeather.com.et/)
+  Single-page static architecture: only canonical root URL is listed;
+  error pages and fragment hashes are intentionally excluded.
 -->
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
     <loc>https://yealeather.com.et/</loc>
-    <lastmod>2026-12-08</lastmod>
+    <lastmod>2026-12-08T03:15:24+03:00</lastmod>
     <changefreq>monthly</changefreq>
     <priority>1.0</priority>
     <image:image>
       <image:loc>https://yealeather.com.et/assets/images/hero-cinematic-craft-1200.webp</image:loc>
-      <image:title>Yea Leather Manufacturing Atelier Craftsmanship</image:title>
+      <image:title>Cinematic luxury handbag drafting schematics and artisan craftsmanship in Addis Ababa atelier</image:title>
+      <image:caption>Cinematic luxury handbag drafting schematics and artisan craftsmanship in Addis Ababa atelier</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://yealeather.com.et/assets/images/about-sunlit-tote-1200.webp</image:loc>
+      <image:title>Executive dark navy leather tote bag on sunlit marble desk</image:title>
+      <image:caption>Executive dark navy leather tote bag on sunlit marble desk</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://yealeather.com.et/assets/images/about-lifestyle-hobo-1200.webp</image:loc>
+      <image:title>Handcrafted two-tone leather hobo bag on sunlit marble</image:title>
+      <image:caption>Handcrafted two-tone leather hobo bag on sunlit marble</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://yealeather.com.et/assets/images/craft-01-design-1200.webp</image:loc>
+      <image:title>Artisan workbench with handbag drafting schematics and brass tools</image:title>
+      <image:caption>Artisan workbench with handbag drafting schematics and brass tools</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://yealeather.com.et/assets/images/craft-02-selection-1200.webp</image:loc>
+      <image:title>Master craftsman inspecting natural grain of Ethiopian bovine hide</image:title>
+      <image:caption>Master craftsman inspecting natural grain of Ethiopian bovine hide</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://yealeather.com.et/assets/images/craft-03-cutting-1200.webp</image:loc>
+      <image:title>Artisan hands precision-cutting chestnut leather with brass template on walnut workbench</image:title>
+      <image:caption>Artisan hands precision-cutting chestnut leather with brass template on walnut workbench</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://yealeather.com.et/assets/images/craft-04-stitching-1200.webp</image:loc>
+      <image:title>Two-needle saddle stitching through espresso leather with waxed linen thread</image:title>
+      <image:caption>Two-needle saddle stitching through espresso leather with waxed linen thread</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://yealeather.com.et/assets/images/craft-05-finishing-1200.webp</image:loc>
+      <image:title>Artisan burnishing cognac leather strap edge with wooden slicker tool and beeswax</image:title>
+      <image:caption>Artisan burnishing cognac leather strap edge with wooden slicker tool and beeswax</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://yealeather.com.et/assets/images/craft-06-quality-1200.webp</image:loc>
+      <image:title>Artisan inspecting finished espresso leather tote with gold hardware in atelier</image:title>
+      <image:caption>Artisan inspecting finished espresso leather tote with gold hardware in atelier</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://yealeather.com.et/assets/images/cinematic-duffel-lounge-1200.webp</image:loc>
+      <image:title>Handcrafted cognac leather duffel bag in luxury lounge</image:title>
+      <image:caption>Handcrafted cognac leather duffel bag in luxury lounge</image:caption>
     </image:image>
     <image:image>
       <image:loc>https://yealeather.com.et/assets/images/collection-handbag-bento-1200.webp</image:loc>
-      <image:title>Ladies' Genuine Leather Handbags — Yea Leather Manufacturing</image:title>
+      <image:title>Structured cognac and espresso genuine full-grain leather handbag on travertine stone</image:title>
+      <image:caption>Structured cognac and espresso genuine full-grain leather handbag on travertine stone</image:caption>
     </image:image>
     <image:image>
       <image:loc>https://yealeather.com.et/assets/images/collection-mens-briefcase-1200.webp</image:loc>
-      <image:title>Men's Leather Briefcases and Weekenders — Yea Leather Manufacturing</image:title>
+      <image:title>Espresso pull-up leather double-buckle messenger briefcase and cognac travel bag</image:title>
+      <image:caption>Espresso pull-up leather double-buckle messenger briefcase and cognac travel bag</image:caption>
     </image:image>
     <image:image>
       <image:loc>https://yealeather.com.et/assets/images/collection-shoes-bento-1200.webp</image:loc>
-      <image:title>Handcrafted Ethiopian Leather Shoes — Yea Leather Manufacturing</image:title>
+      <image:title>Handcrafted cognac full-grain calf leather penny loafers</image:title>
+      <image:caption>Handcrafted cognac full-grain calf leather penny loafers</image:caption>
     </image:image>
     <image:image>
       <image:loc>https://yealeather.com.et/assets/images/collection-belts-bento-1200.webp</image:loc>
-      <image:title>Full-Grain Genuine Leather Belts — Yea Leather Manufacturing</image:title>
+      <image:title>Curated collection of handcrafted Ethiopian full-grain leather belts with antique gold buckles</image:title>
+      <image:caption>Curated collection of handcrafted Ethiopian full-grain leather belts with antique gold buckles</image:caption>
     </image:image>
     <image:image>
       <image:loc>https://yealeather.com.et/assets/images/collection-custom-bento-1200.webp</image:loc>
-      <image:title>Custom Bespoke Ethiopian Leather Goods — Yea Leather Manufacturing</image:title>
+      <image:title>Bespoke leather atelier commissions, hides, and solid brass hardware</image:title>
+      <image:caption>Bespoke leather atelier commissions, hides, and solid brass hardware</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://yealeather.com.et/assets/images/custom-order-folio-1200.webp</image:loc>
+      <image:title>Chestnut executive leather folio briefcase handcrafted in Addis Ababa</image:title>
+      <image:caption>Chestnut executive leather folio briefcase handcrafted in Addis Ababa</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://yealeather.com.et/assets/images/product-handbag-tote-twotone-1200.webp</image:loc>
+      <image:title>The Merkato Two-Tone Shoulder Tote — Ladies&apos; Handbags | Yea Leather Manufacturing</image:title>
+      <image:caption>Dual-tone navy and saddle-brown construction, reinforced base studs, double rolled handles. (Full-Grain Highland Bovine Leather)</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://yealeather.com.et/assets/images/product-handbag-crossbody-blue-1200.webp</image:loc>
+      <image:title>The Bole Compact Crossbody — Ladies&apos; Handbags | Yea Leather Manufacturing</image:title>
+      <image:caption>Minimalist profile with magnetic closure and soft suede lining. (Supple Ethiopian Leather)</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://yealeather.com.et/assets/images/hero-atelier-bag-1200.webp</image:loc>
+      <image:title>The Sovereign Atelier Handbag — Ladies&apos; Handbags | Yea Leather Manufacturing</image:title>
+      <image:caption>Structured haute-couture silhouette with antique brushed gold turnlock hardware. (Deep Espresso Calfskin)</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://yealeather.com.et/assets/images/product-mens-briefcase-1200.webp</image:loc>
+      <image:title>The Executive Document Briefcase — Men&apos;s Bags | Yea Leather Manufacturing</image:title>
+      <image:caption>Dual padded laptop compartments, luggage sleeve, removable strap. (Genuine Full-Grain Leather)</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://yealeather.com.et/assets/images/product-mens-duffel-honey-1200.webp</image:loc>
+      <image:title>The Artisan Honey Travel Duffle — Men&apos;s Bags | Yea Leather Manufacturing</image:title>
+      <image:caption>Heritage brass zips, reinforced carrying handles, detachable shoulder strap. (Handcrafted Pull-Up Leather)</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://yealeather.com.et/assets/images/product-shoes-artisan-1200.webp</image:loc>
+      <image:title>The Atelier Oxford Dress Shoe — Leather Shoes | Yea Leather Manufacturing</image:title>
+      <image:caption>Closed-lacing silhouette, hand-dyed patina, Goodyear welt. (Full-Grain Bovine Leather)</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://yealeather.com.et/assets/images/product-shoes-oxford-1200.webp</image:loc>
+      <image:title>The Debre Zeit Goodyear-Welted Dress Shoe — Leather Shoes | Yea Leather Manufacturing</image:title>
+      <image:caption>Hand-waxed cap-toe burnishing, channel-stitched leather sole, full glove-leather lining. (Hand-Burnished Cognac Calfskin)</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://yealeather.com.et/assets/images/product-shoes-chelsea-1200.webp</image:loc>
+      <image:title>The Abyssinian Chelsea Boot — Leather Shoes | Yea Leather Manufacturing</image:title>
+      <image:caption>Elasticated side gussets, dual pull tabs, Vibram-reinforced sole. (Genuine Ethiopian Highland Leather)</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://yealeather.com.et/assets/images/product-belts-dress-1200.webp</image:loc>
+      <image:title>The Classic Dress Belt — Leather Belts | Yea Leather Manufacturing</image:title>
+      <image:caption>Tapered hand-burnished edge, antique gold framed buckle. (Full-Grain Espresso Leather)</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://yealeather.com.et/assets/images/product-belts-reversible-1200.webp</image:loc>
+      <image:title>The Reversible Artisan Belt — Leather Belts | Yea Leather Manufacturing</image:title>
+      <image:caption>Dual-tone rotating brass buckle with contrast saddle stitch. (Genuine Espresso &amp; Cognac Leather)</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://yealeather.com.et/assets/images/product-belts-harness-1200.webp</image:loc>
+      <image:title>The Heritage Harness Casual Belt — Leather Belts | Yea Leather Manufacturing</image:title>
+      <image:caption>Beveled edge, hand-waxed finish, solid antique brass buckle. (Heavy-Gauge Waxed Full-Grain Leather)</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://yealeather.com.et/assets/images/product-belts-waist-1200.webp</image:loc>
+      <image:title>The Minimalist Waist Belt — Leather Belts | Yea Leather Manufacturing</image:title>
+      <image:caption>Sleek contour silhouette with warm brass pin closure. (Supple Highland Honey Leather)</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://yealeather.com.et/assets/images/product-handbag-executive-navy-1200.webp</image:loc>
+      <image:title>Private Label Executive Suites — Custom Leather Products | Yea Leather Manufacturing</image:title>
+      <image:caption>Customized corporate desk sets, portfolios, and bespoke giftware. (Bespoke Leather Selection)</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://yealeather.com.et/assets/images/product-custom-hobo-orange-1200.webp</image:loc>
+      <image:title>One-of-a-Kind Atelier Commissions — Custom Leather Products | Yea Leather Manufacturing</image:title>
+      <image:caption>Individual pattern creation with personalized embossed initials. (Client-Selected Genuine Hides)</image:caption>
     </image:image>
   </url>
 </urlset>

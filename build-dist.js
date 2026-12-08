@@ -261,7 +261,8 @@ if (!distIndex.includes('<link rel="canonical" href="https://yealeather.com.et/"
 if (!dist404.includes('content="noindex, follow"') || !dist404.includes('<base href="/">')) {
   throw new Error('SEO Build Gate Failed: 404.html missing noindex or base href');
 }
-if (!distSitemap.includes('<loc>https://yealeather.com.et/</loc>') || distSitemap.includes('404.html')) {
+const sitemapLocs = [...distSitemap.matchAll(/<loc>([^<]+)<\/loc>/gi)].map(m => m[1]);
+if (sitemapLocs.length === 0 || !sitemapLocs.includes('https://yealeather.com.et/') || sitemapLocs.some(u => u.includes('404') || u.includes('#'))) {
   throw new Error('SEO Build Gate Failed: sitemap.xml invalid canonical URLs');
 }
 if (!distRobots.includes('Sitemap: https://yealeather.com.et/sitemap.xml')) {
