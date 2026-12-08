@@ -12,6 +12,11 @@
     <changefreq>monthly</changefreq>
     <priority>1.0</priority>
     <image:image>
+      <image:loc>https://yealeather.com.et/assets/og-image.jpg</image:loc>
+      <image:title>Yea Leather Manufacturing — Ethiopian Genuine Leather Handbag</image:title>
+      <image:caption>Handcrafted genuine Ethiopian pebbled navy leather crossbody handbag by Yea Leather Manufacturing, Addis Ababa.</image:caption>
+    </image:image>
+    <image:image>
       <image:loc>https://yealeather.com.et/assets/images/hero-cinematic-craft-1200.webp</image:loc>
       <image:title>Cinematic luxury handbag drafting schematics and artisan craftsmanship in Addis Ababa atelier</image:title>
       <image:caption>Cinematic luxury handbag drafting schematics and artisan craftsmanship in Addis Ababa atelier</image:caption>

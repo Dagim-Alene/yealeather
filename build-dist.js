@@ -240,8 +240,8 @@ notFoundHTML = notFoundHTML.replace(
 );
 fs.writeFileSync(path.join(DIST, '404.html'), notFoundHTML, 'utf8');
 
-// 6. Copy Root SEO & Apache Hosting files
-['robots.txt', 'sitemap.xml', 'site.webmanifest', '.htaccess'].forEach(file => {
+// 6. Copy Root SEO, Favicon & Apache Hosting files
+['favicon.ico', 'robots.txt', 'sitemap.xml', 'site.webmanifest', '.htaccess'].forEach(file => {
   if (fs.existsSync(path.join(ROOT, file))) {
     fs.copyFileSync(path.join(ROOT, file), path.join(DIST, file));
     console.log(`  ${file}`);
@@ -268,9 +268,20 @@ if (sitemapLocs.length === 0 || !sitemapLocs.includes('https://yealeather.com.et
 if (!distRobots.includes('Sitemap: https://yealeather.com.et/sitemap.xml')) {
   throw new Error('SEO Build Gate Failed: robots.txt missing sitemap directive');
 }
-if (!fs.existsSync(path.join(DIST, '.htaccess'))) {
-  throw new Error('SEO Build Gate Failed: dist/.htaccess missing');
-}
+[
+  '.htaccess',
+  'favicon.ico',
+  'assets/favicon.ico',
+  'assets/favicon.svg',
+  'assets/favicon-32x32.png',
+  'assets/favicon-48x48.png',
+  'assets/apple-touch-icon.png',
+  'assets/og-image.jpg'
+].forEach(reqAsset => {
+  if (!fs.existsSync(path.join(DIST, reqAsset))) {
+    throw new Error(`SEO Build Gate Failed: dist/${reqAsset} missing`);
+  }
+});
 const jsonLdMatches = [...distIndex.matchAll(/<script type="application\/ld\+json">([\s\S]*?)<\/script>/gi)];
 if (jsonLdMatches.length < 2) {
   throw new Error('SEO Build Gate Failed: Expected Organization + Catalog JSON-LD blocks');

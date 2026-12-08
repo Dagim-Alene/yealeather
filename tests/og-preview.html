@@ -12,104 +12,109 @@
       background-color: #1E1410;
       color: #F6F0E6;
       font-family: 'Jost', sans-serif;
+      display: grid;
+      grid-template-columns: 560px 640px;
+      position: relative;
+    }
+    .left {
       position: relative;
       display: flex;
       flex-direction: column;
-      align-items: center;
       justify-content: center;
-      text-align: center;
-      padding: 60px;
+      padding: 56px 52px 56px 60px;
+      background:
+        radial-gradient(circle at 15% 20%, rgba(184, 155, 94, 0.12) 0%, transparent 55%),
+        linear-gradient(155deg, #241813 0%, #1E1410 60%, #140D0A 100%);
+      border-right: 1px solid rgba(184, 155, 94, 0.45);
     }
     .frame {
       position: absolute;
-      inset: 32px;
-      border: 1px solid rgba(184, 155, 94, 0.4);
+      inset: 24px;
+      right: 24px;
+      border: 1px solid rgba(184, 155, 94, 0.28);
       pointer-events: none;
+      z-index: 10;
     }
-    .frame-corner {
-      position: absolute;
-      width: 16px;
-      height: 16px;
-      border-color: #B89B5E;
-      border-style: solid;
-      pointer-events: none;
-    }
-    .frame-tl { top: 24px; left: 24px; border-width: 2px 0 0 2px; }
-    .frame-tr { top: 24px; right: 24px; border-width: 2px 2px 0 0; }
-    .frame-bl { bottom: 24px; left: 24px; border-width: 0 0 2px 2px; }
-    .frame-br { bottom: 24px; right: 24px; border-width: 0 2px 2px 0; }
     .eyebrow {
-      font-size: 14px;
-      letter-spacing: 0.35em;
+      font-size: 12px;
+      letter-spacing: 0.3em;
       text-transform: uppercase;
       color: #B89B5E;
-      margin-bottom: 24px;
+      margin-bottom: 22px;
     }
     .brand {
       font-family: 'Cormorant Garamond', Georgia, serif;
-      font-size: 110px;
+      font-size: 96px;
       font-weight: 300;
-      letter-spacing: 0.15em;
-      line-height: 1;
+      letter-spacing: 0.16em;
+      line-height: 0.95;
       color: #F6F0E6;
-      margin-bottom: 8px;
+      margin-bottom: 10px;
     }
     .subbrand {
-      font-size: 16px;
-      letter-spacing: 0.32em;
+      font-size: 14px;
+      letter-spacing: 0.28em;
       text-transform: uppercase;
       color: #B89B5E;
-      margin-bottom: 32px;
+      margin-bottom: 28px;
     }
     .divider {
-      width: 80px;
+      width: 68px;
       height: 1px;
       background: #B89B5E;
-      margin: 0 auto 28px;
-      opacity: 0.6;
+      margin-bottom: 24px;
+      opacity: 0.75;
     }
     .tagline {
       font-family: 'Cormorant Garamond', Georgia, serif;
-      font-size: 32px;
+      font-size: 30px;
       font-style: italic;
-      color: rgba(246, 240, 230, 0.88);
-      margin-bottom: 24px;
+      font-weight: 300;
+      line-height: 1.25;
+      color: rgba(246, 240, 230, 0.92);
+      margin-bottom: 28px;
     }
-    .pills {
-      display: flex;
-      gap: 16px;
-      font-size: 13px;
-      letter-spacing: 0.15em;
+    .location {
+      font-size: 12px;
+      letter-spacing: 0.2em;
       text-transform: uppercase;
-      color: rgba(246, 240, 230, 0.6);
+      color: rgba(246, 240, 230, 0.65);
     }
-    .pill {
-      border: 1px solid rgba(184, 155, 94, 0.25);
-      padding: 6px 16px;
-      background: rgba(30, 20, 16, 0.6);
+    .right {
+      position: relative;
+      width: 640px;
+      height: 630px;
+      overflow: hidden;
+      background: #8E8477;
+    }
+    .right img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      object-position: center 78%;
+      display: block;
+    }
+    .right::after {
+      content: '';
+      position: absolute;
+      inset: 0;
+      background: linear-gradient(to right, rgba(20, 13, 10, 0.28) 0%, transparent 18%);
+      pointer-events: none;
     }
   </style>
 </head>
 <body>
   <div class="frame"></div>
-  <div class="frame-corner frame-tl"></div>
-  <div class="frame-corner frame-tr"></div>
-  <div class="frame-corner frame-bl"></div>
-  <div class="frame-corner frame-br"></div>
-  
-  <div class="eyebrow">ETHIOPIAN GENUINE LEATHER ATELIER</div>
-  <h1 class="brand">YEA</h1>
-  <div class="subbrand">LEATHER MANUFACTURING</div>
-  <div class="divider"></div>
-  <div class="tagline">Crafting Elegance. Creating Lasting Value.</div>
-  
-  <div class="pills">
-    <span class="pill">Handbags</span>
-    <span class="pill">Men's Bags</span>
-    <span class="pill">Shoes</span>
-    <span class="pill">Belts</span>
-    <span class="pill">Custom Commissions</span>
-    <span class="pill">Addis Ababa, Ethiopia</span>
+  <div class="left">
+    <div class="eyebrow">ETHIOPIAN LEATHER ATELIER</div>
+    <h1 class="brand">YEA</h1>
+    <div class="subbrand">LEATHER MANUFACTURING</div>
+    <div class="divider"></div>
+    <p class="tagline">Crafting Elegance.<br>Creating Lasting Value.</p>
+    <div class="location">Handcrafted in Addis Ababa &bull; yealeather.com.et</div>
+  </div>
+  <div class="right">
+    <img src="../source/dd.jpg" alt="Genuine Ethiopian pebbled leather handbag handcrafted by Yea Leather Manufacturing">
   </div>
 </body>
 </html>
