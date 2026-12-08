@@ -287,11 +287,25 @@ if (jsonLdMatches.length < 2) {
   throw new Error('SEO Build Gate Failed: Expected Organization + Catalog JSON-LD blocks');
 }
 jsonLdMatches.forEach((m, idx) => {
+  let parsed;
   try {
-    JSON.parse(m[1]);
+    parsed = JSON.parse(m[1]);
   } catch (err) {
     throw new Error(`SEO Build Gate Failed: Invalid JSON-LD block #${idx + 1}: ${err.message}`);
   }
+  // Guard against bare @type:"Product" nodes missing offers/review/aggregateRating
+  const walk = node => {
+    if (Array.isArray(node)) {
+      node.forEach(walk);
+    } else if (node && typeof node === 'object') {
+      const types = Array.isArray(node['@type']) ? node['@type'] : [node['@type']];
+      if (types.includes('Product') && !node.offers && !node.review && !node.aggregateRating) {
+        throw new Error(`SEO Build Gate Failed: Bare @type:"Product" (${node.name || 'unnamed'}) triggers Google Product Snippet error without offers/review/aggregateRating`);
+      }
+      Object.values(node).forEach(walk);
+    }
+  };
+  walk(parsed);
 });
 
 console.log('\n✓ Production /dist build and SEO integrity checks complete with zero test/dev files.');
