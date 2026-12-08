@@ -1,12 +1,37 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <!--
-  sitemap.xml for YEA LEATHER MANUFACTURING (yealeather.com.et)
+  sitemap.xml for YEA LEATHER MANUFACTURING (https://yealeather.com.et/)
 -->
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
+        xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
     <loc>https://yealeather.com.et/</loc>
     <lastmod>2026-12-08</lastmod>
     <changefreq>monthly</changefreq>
     <priority>1.0</priority>
+    <image:image>
+      <image:loc>https://yealeather.com.et/assets/images/hero-cinematic-craft-1200.webp</image:loc>
+      <image:title>Yea Leather Manufacturing Atelier Craftsmanship</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://yealeather.com.et/assets/images/collection-handbag-bento-1200.webp</image:loc>
+      <image:title>Ladies' Genuine Leather Handbags — Yea Leather Manufacturing</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://yealeather.com.et/assets/images/collection-mens-briefcase-1200.webp</image:loc>
+      <image:title>Men's Leather Briefcases and Weekenders — Yea Leather Manufacturing</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://yealeather.com.et/assets/images/collection-shoes-bento-1200.webp</image:loc>
+      <image:title>Handcrafted Ethiopian Leather Shoes — Yea Leather Manufacturing</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://yealeather.com.et/assets/images/collection-belts-bento-1200.webp</image:loc>
+      <image:title>Full-Grain Genuine Leather Belts — Yea Leather Manufacturing</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://yealeather.com.et/assets/images/collection-custom-bento-1200.webp</image:loc>
+      <image:title>Custom Bespoke Ethiopian Leather Goods — Yea Leather Manufacturing</image:title>
+    </image:image>
   </url>
 </urlset>
