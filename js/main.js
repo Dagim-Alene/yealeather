@@ -83,14 +83,14 @@ document.addEventListener('DOMContentLoaded', () => {
   const heroScroll = document.getElementById('heroScroll');
   const heroSideTag = document.querySelector('.hero__side-tag');
 
-  // Hard safety timeout: Preloader must NEVER block longer than 3.0 seconds
+  // Hard safety timeout: Preloader must NEVER block longer than 2.2 seconds
   setTimeout(() => {
     if (preloader && preloader.style.display !== 'none') {
       preloader.style.display = 'none';
       unlockScroll();
       initHeroReveal();
     }
-  }, 3000);
+  }, 2200);
 
   function initHeroReveal() {
     if (prefersReducedMotion || typeof gsap === 'undefined') {
@@ -159,24 +159,24 @@ document.addEventListener('DOMContentLoaded', () => {
       .to(preloaderLogo, {
         opacity: 1,
         y: 0,
-        duration: 0.55,
+        duration: 0.38,
         ease: 'power2.out',
       })
       .to(preloaderLine, {
         scaleX: 1,
-        duration: 0.65,
+        duration: 0.42,
         ease: 'power3.inOut',
-      }, '-=0.25')
+      }, '-=0.18')
       .to(preloaderSub, {
         opacity: 1,
         y: 0,
-        duration: 0.45,
+        duration: 0.3,
         ease: 'power2.out',
-      }, '-=0.35')
-      .to({}, { duration: 0.15 })
+      }, '-=0.2')
+      .to({}, { duration: 0.05 })
       .to(preloader, {
         yPercent: -100,
-        duration: 0.75,
+        duration: 0.55,
         ease: 'power3.inOut',
         onStart: () => {
           initHeroReveal();
@@ -1123,16 +1123,20 @@ document.addEventListener('DOMContentLoaded', () => {
         const pieceMsg = `Hello YEA LEATHER, I am interested in "${prod.name}" (${prod.material}). Could you share availability and details?`;
         const safeName = prod.name.replace(/"/g, '&quot;');
         const safeMat  = prod.material.replace(/"/g, '&quot;');
+        const jpgSrc   = prod.image ? prod.image.replace(/\.webp$/i, '.jpg') : '';
         return `
         <article class="modal-product-card">
           <div class="modal-product-card__thumb">
             ${prod.image ? `
-              <img src="${prod.image}" alt="${safeName}" class="modal-product-card__img" loading="lazy" decoding="async">
+              <picture>
+                <source type="image/webp" srcset="${prod.image}">
+                <img src="${jpgSrc}" alt="${safeName} — ${safeMat}, handcrafted by Yea Leather Manufacturing" width="600" height="450" class="modal-product-card__img" loading="lazy" decoding="async">
+              </picture>
             ` : `
               <span>[ ${data.title} &bull; ${String(idx + 1).padStart(2, '0')} ]</span>
             `}
           </div>
-          <h4 class="modal-product-card__name">${prod.name}</h4>
+          <h3 class="modal-product-card__name">${prod.name}</h3>
           <span class="modal-product-card__mat">${prod.material}</span>
           <p class="modal-product-card__desc">${prod.detail}</p>
           <div class="modal-product-card__actions">

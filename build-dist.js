@@ -206,7 +206,7 @@ assetFiles.forEach(file => {
 
 const imageFiles = fs.readdirSync(path.join(ROOT, 'assets', 'images'));
 imageFiles.forEach(file => {
-  if (/\.(svg|png|jpg|jpeg|webp|gif|ico)$/i.test(file)) {
+  if (/\.(svg|png|jpg|jpeg|webp|avif|gif|ico)$/i.test(file)) {
     fs.copyFileSync(path.join(ROOT, 'assets', 'images', file), path.join(DIST, 'assets', 'images', file));
   }
 });
@@ -248,4 +248,38 @@ fs.writeFileSync(path.join(DIST, '404.html'), notFoundHTML, 'utf8');
   }
 });
 
-console.log('\n✓ Production /dist build complete with zero test/dev files.');
+// 7. Production SEO & Integrity Validation Gate
+console.log('Running production SEO integrity checks...');
+const distIndex = fs.readFileSync(path.join(DIST, 'index.html'), 'utf8');
+const dist404   = fs.readFileSync(path.join(DIST, '404.html'), 'utf8');
+const distSitemap = fs.readFileSync(path.join(DIST, 'sitemap.xml'), 'utf8');
+const distRobots  = fs.readFileSync(path.join(DIST, 'robots.txt'), 'utf8');
+
+if (!distIndex.includes('<link rel="canonical" href="https://yealeather.com.et/">')) {
+  throw new Error('SEO Build Gate Failed: Missing canonical URL in dist/index.html');
+}
+if (!dist404.includes('content="noindex, follow"') || !dist404.includes('<base href="/">')) {
+  throw new Error('SEO Build Gate Failed: 404.html missing noindex or base href');
+}
+if (!distSitemap.includes('<loc>https://yealeather.com.et/</loc>') || distSitemap.includes('404.html')) {
+  throw new Error('SEO Build Gate Failed: sitemap.xml invalid canonical URLs');
+}
+if (!distRobots.includes('Sitemap: https://yealeather.com.et/sitemap.xml')) {
+  throw new Error('SEO Build Gate Failed: robots.txt missing sitemap directive');
+}
+if (!fs.existsSync(path.join(DIST, '.htaccess'))) {
+  throw new Error('SEO Build Gate Failed: dist/.htaccess missing');
+}
+const jsonLdMatches = [...distIndex.matchAll(/<script type="application\/ld\+json">([\s\S]*?)<\/script>/gi)];
+if (jsonLdMatches.length < 2) {
+  throw new Error('SEO Build Gate Failed: Expected Organization + Catalog JSON-LD blocks');
+}
+jsonLdMatches.forEach((m, idx) => {
+  try {
+    JSON.parse(m[1]);
+  } catch (err) {
+    throw new Error(`SEO Build Gate Failed: Invalid JSON-LD block #${idx + 1}: ${err.message}`);
+  }
+});
+
+console.log('\n✓ Production /dist build and SEO integrity checks complete with zero test/dev files.');
